@@ -1,0 +1,48 @@
+.citas-container {
+  padding: 2rem;
+  background: #fff;
+  min-height: 100vh;
+}
+
+.citas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.citas-header h2 {
+  color: #333;
+  font-size: 1.7rem;
+}
+
+.citas-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.cita-card {
+  background: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 1.2rem;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.cita-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+}
+
+.cita-fecha {
+  font-weight: bold;
+  color: #b9935a;
+  font-size: 1.1rem;
+}
+
+.cita-barbero {
+  color: #333;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}

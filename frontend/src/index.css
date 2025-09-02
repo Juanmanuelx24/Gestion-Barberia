@@ -1,0 +1,7 @@
+
+/* Eliminar scroll horizontal en toda la página */
+body {
+  overflow-x: hidden;
+}
+
+

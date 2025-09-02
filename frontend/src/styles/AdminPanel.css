@@ -1,0 +1,434 @@
+/* Botones premium para login y registro en navbar */
+.navbar-link-btn {
+  background: linear-gradient(90deg, #ffd700 0%, #b9935a 100%);
+  color: #232526;
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 1.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0.3rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(185,147,90,0.07);
+  text-decoration: none;
+  display: inline-block;
+}
+.navbar-link-btn:hover, .navbar-link-btn:focus {
+  background: linear-gradient(90deg, #ffe066 0%, #b9931a 100%);
+  color: #232526;
+  box-shadow: 0 4px 16px 0 rgba(185,147,26,0.13);
+  outline: none;
+  text-decoration: none;
+}
+/* Botones de navegación en el navbar para usuario */
+.navbar-btn-link {
+  background: linear-gradient(90deg, #ffd700 0%, #b9935a 100%);
+  color: #232526;
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 1.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0.3rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(185,147,90,0.07);
+}
+.navbar-btn-link:hover, .navbar-btn-link:focus {
+  background: linear-gradient(90deg, #ffe066 0%, #b9931a 100%);
+  color: #232526;
+  box-shadow: 0 4px 16px 0 rgba(185,147,26,0.13);
+  outline: none;
+}
+/* Mejorar proporción y alineación de tablas administrativas */
+.admin-table th, .admin-table td {
+  vertical-align: middle;
+  text-align: left;
+  padding: 0.6rem 0.7rem;
+  color: #232526;
+}
+
+.admin-servicios-table th:nth-child(1),
+.admin-servicios-table td:nth-child(1) {
+  min-width: 140px;
+  max-width: 200px;
+  width: 18%;
+}
+.admin-servicios-table th:nth-child(2),
+.admin-servicios-table td:nth-child(2) {
+  min-width: 180px;
+  max-width: 320px;
+  width: 32%;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+.admin-servicios-table th:nth-child(3) {
+  min-width: 90px;
+  width: 12%;
+  text-align: left;
+  padding-left: 12px;
+  color: #b9935a;
+}
+.admin-servicios-table td:nth-child(3) {
+  min-width: 90px;
+  width: 12%;
+  text-align: left;
+  padding-left: 12px;
+  color: #232526;
+}
+.admin-servicios-table th:nth-child(4),
+.admin-servicios-table td:nth-child(4) {
+  min-width: 80px;
+  width: 10%;
+  text-align: center;
+}
+.admin-servicios-table th:nth-child(5),
+.admin-servicios-table td:nth-child(5) {
+  min-width: 120px;
+  width: 14%;
+  text-align: center;
+}
+
+.admin-barberos-table th:nth-child(1),
+.admin-barberos-table td:nth-child(1) {
+  min-width: 140px;
+  max-width: 200px;
+  width: 30%;
+}
+.admin-barberos-table th:nth-child(2),
+.admin-barberos-table td:nth-child(2) {
+  min-width: 200px;
+  max-width: 350px;
+  width: 50%;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+.admin-barberos-table th:nth-child(3),
+.admin-barberos-table td:nth-child(3) {
+  min-width: 120px;
+  width: 20%;
+  text-align: center;
+}
+
+.admin-citas-table th, .admin-citas-table td {
+  white-space: nowrap;
+}
+.admin-citas-table th:nth-child(1),
+.admin-citas-table td:nth-child(1) {
+  min-width: 120px;
+  width: 13%;
+}
+.admin-citas-table th:nth-child(2),
+.admin-citas-table td:nth-child(2) {
+  min-width: 140px;
+  width: 15%;
+}
+.admin-citas-table th:nth-child(3),
+.admin-citas-table td:nth-child(3) {
+  min-width: 120px;
+  width: 13%;
+}
+.admin-citas-table th:nth-child(4),
+.admin-citas-table td:nth-child(4) {
+  min-width: 90px;
+  width: 10%;
+  text-align: right;
+}
+.admin-citas-table th:nth-child(5),
+.admin-citas-table td:nth-child(5) {
+  min-width: 120px;
+  width: 13%;
+}
+.admin-citas-table th:nth-child(6),
+.admin-citas-table td:nth-child(6) {
+  min-width: 90px;
+  width: 10%;
+  text-align: center;
+}
+.admin-citas-table th:nth-child(7),
+.admin-citas-table td:nth-child(7) {
+  min-width: 120px;
+  width: 13%;
+  text-align: center;
+}
+.admin-citas-table th:nth-child(8),
+.admin-citas-table td:nth-child(8) {
+  min-width: 120px;
+  width: 13%;
+  text-align: center;
+}
+/* Custom select para modales premium */
+.custom-select-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+.custom-select {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #b9935a;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #fffbe6 0%, #f7f7f7 100%);
+  color: #232526;
+  font-size: 1.05rem;
+  font-weight: 600;
+  appearance: none;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(185,147,90,0.07);
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.custom-select:focus {
+  border: 1.5px solid #b9935a;
+  box-shadow: 0 0 0 2px #ffe06644;
+}
+.custom-select option {
+  background: #fff;
+  color: #232526;
+  font-weight: 500;
+}
+/* Estados de cita */
+.estado-cita-select {
+  font-weight: 700;
+  border-radius: 14px;
+  padding: 0.55rem 2.5rem 0.55rem 1.2rem;
+  border: 1.8px solid #e0e0e0;
+  outline: none;
+  font-size: 1.08rem;
+  background: rgba(255,251,230,0.95);
+  box-shadow: 0 4px 18px 0 rgba(185,147,26,0.10), 0 1.5px 6px 0 rgba(185,147,26,0.07);
+  min-width: 140px;
+  text-align: center;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  position: relative;
+  color: #232526;
+  transition: background 0.18s, color 0.18s, border 0.18s, box-shadow 0.18s;
+  cursor: pointer;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="%23b9931a" height="22" viewBox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 1.1rem center;
+  background-size: 1.3em;
+  box-sizing: border-box;
+  filter: drop-shadow(0 1px 0 #fffbe6);
+}
+.estado-cita-select:focus {
+  border: 2px solid #b9935a;
+  background: linear-gradient(90deg, #fffbe6 0%, #fff 100%);
+  box-shadow: 0 0 0 3px #ffe06655;
+}
+.estado-cita-select:hover {
+  background: linear-gradient(90deg, #fffbe6 0%, #fffde6 100%);
+  border: 2px solid #b9931a;
+  box-shadow: 0 2px 12px 0 rgba(185,147,26,0.13);
+}
+.estado-cita-select option {
+  font-weight: 600;
+  color: #232526;
+  background: #fffbe6;
+  border-radius: 0;
+  padding: 0.7rem 1.2rem;
+  font-size: 1.05rem;
+}
+.estado-cita-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.estado-cita-select:focus {
+  border: 1.5px solid #b9935a;
+  background: linear-gradient(90deg, #fffbe6 0%, #fff 100%);
+  box-shadow: 0 0 0 2px #ffe06655;
+}
+.estado-cita-select:hover {
+  background: linear-gradient(90deg, #fffbe6 0%, #fffde6 100%);
+  border: 1.5px solid #b9931a;
+}
+.estado-cita-select option {
+  font-weight: 600;
+  color: #232526;
+  background: #fffbe6;
+  border-radius: 0;
+}
+.estado-pendiente {
+  background: #fffbe6 !important;
+  color: #b9931a !important;
+  border: 1.5px solid #ffe066 !important;
+}
+.estado-confirmada {
+  background: #e6f0ff !important;
+  color: #1976d2 !important;
+  border: 1.5px solid #90caf9 !important;
+}
+.estado-cancelada {
+  background: #ffeaea !important;
+  color: #ff1900 !important;
+  border: 1.5px solid #ff1900 !important;
+}
+.estado-completada {
+  background: #e6ffe6 !important;
+  color: #2e7d32 !important;
+  border: 1.5px solid #81c784 !important;
+}
+.btn-edit {
+  background: #eaf7ff;
+  color: #0077b6;
+  border: 1px solid #0077b6;
+  border-radius: 6px;
+  padding: 0.3rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+.btn-edit:hover {
+  background: #0077b6;
+  color: #fff;
+  border: 1px solid #005f87;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  min-width: 280px;
+  max-width: 380px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.modal-content h3 {
+  margin: 0 0 0.7rem 0;
+  color: #b9935a;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.modal-content input,
+.modal-content select {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7f7f7;
+  transition: border 0.2s;
+  outline: none;
+}
+
+.modal-content input:focus,
+.modal-content select:focus {
+  border: 1.5px solid #b9935a;
+  background: #fff;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+}
+
+.modal-actions button {
+  padding: 0.6rem 1.3rem;
+  border: none;
+  border-radius: 7px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ffd700 0%, #b9935a 100%);
+  color: #232526;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.modal-actions button[type="button"] {
+  background: #eee;
+  color: #444;
+}
+
+.modal-actions button:disabled {
+  background: #ccc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #ff1900;
+  background: #ffeaea;
+  border-left: 4px solid #ff1900;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.98rem;
+  margin-bottom: -0.5rem;
+  margin-top: -0.5rem;
+}
+
+
+.admin-barberos-panel, .admin-citas-panel, .admin-servicios-panel {
+  margin-top: 2.2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,38,135,0.07);
+  padding: 1.2rem 1.5rem 1.5rem 1.5rem;
+}
+
+.admin-barberos-panel h2, .admin-citas-panel h2, .admin-servicios-panel h2 {
+  margin-top: 0;
+  color: #232526;
+  font-size: 1.25rem;
+  margin-bottom: 1.1rem;
+}
+
+.admin-barberos-table, .admin-citas-table, .admin-servicios-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.admin-barberos-table th, .admin-citas-table th, .admin-servicios-table th {
+  text-align: left;
+  padding: 0.6rem 0.5rem;
+  color: #b9935a;
+  font-weight: 700;
+  border-bottom: 2px solid #f0e6c7;
+}
+
+.admin-barberos-table td, .admin-citas-table td, .admin-servicios-table td {
+  padding: 0.5rem 0.5rem;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.btn-delete {
+  background: #ffeaea;
+  color: #ff1900;
+  border: 1px solid #ff1900;
+  border-radius: 6px;
+  padding: 0.3rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-delete:hover {
+  background: #ff1900;
+  color: #fff;
+}

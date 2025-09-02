@@ -1,0 +1,13 @@
+body, button, input, select, textarea {
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  color: #232526;
+  font-size: 1rem;
+}
+
+.dashboard-header h1, .admin-citas-panel h2, .admin-barberos-panel h2 {
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  font-weight: 700;
+  color: #232526;
+}
+
+/* Puedes ajustar aquí la fuente y color base para todo el frontend */

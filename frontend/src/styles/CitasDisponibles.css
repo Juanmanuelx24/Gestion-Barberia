@@ -1,0 +1,95 @@
+
+body {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  background: #232526;
+}
+
+.citas-container {
+  padding: 2.5rem 1.5rem;
+  background: linear-gradient(120deg, #232526 0%, #414345 100%);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.18);
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
+.citas-container h2 {
+  color: #ffd700;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.citas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.cita-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid #ffd70022;
+}
+.cita-card:hover {
+  transform: translateY(-7px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(185, 147, 90, 0.18);
+  border-color: #ffd700;
+}
+
+.cita-header {
+  background: linear-gradient(90deg, #ffd700 0%, #b9935a 100%);
+  color: #232526;
+  padding: 1.2rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #eee;
+}
+.cita-header i {
+  font-size: 1.3rem;
+}
+
+.cita-body {
+  padding: 1.2rem 1rem 0.5rem 1rem;
+}
+.cita-body p {
+  margin: 0.5rem 0;
+  color: #232526;
+  font-size: 1.05rem;
+}
+
+.btn-reservar {
+  width: 90%;
+  margin: 1rem auto 1.2rem auto;
+  display: block;
+  padding: 0.9rem 0;
+  background: linear-gradient(90deg, #ffd700 0%, #b9935a 100%);
+  border: none;
+  color: #232526;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(185, 147, 90, 0.08);
+}
+.btn-reservar:hover {
+  background: linear-gradient(90deg, #ffe066 0%, #b9935a 100%);
+  transform: scale(1.04);
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #ffd700;
+  font-size: 1.2rem;
+  font-family: 'Montserrat', sans-serif;
+}
